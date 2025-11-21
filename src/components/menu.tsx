@@ -1,7 +1,7 @@
 import React from 'react'
 import './menu.css'
 
-function menu() {
+function Menu() {
   return (
     <div className="arka">
         <h3 className="logo">Menu Bar</h3>
@@ -21,4 +21,4 @@ function menu() {
   )
 }
 
-export default menu
+export default Menu
