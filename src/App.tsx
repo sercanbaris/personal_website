@@ -8,7 +8,7 @@ function App() {
   return (
     <>
       <div className="App">
-        <Menu />
+        <Menu title="Menu Bar" />
         <div>
           <h1>Hello World!</h1>
         </div>
